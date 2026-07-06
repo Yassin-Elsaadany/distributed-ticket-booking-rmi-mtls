@@ -1,0 +1,17 @@
+# Java build output
+*.class
+out/
+build/
+target/
+
+# Local certs/keys generated for demo
+certs/
+*.jks
+*.keystore
+*.truststore
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
